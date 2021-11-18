@@ -8,4 +8,4 @@
 * [Logboek](https://github.com/Tomvandenberg11/frontend-data/wiki/Logboek)
 
 ### Evaluatie 📝
-* [Logboek](https://github.com/Tomvandenberg11/frontend-data/wiki/Evaluatie)
+* [Evaluatie](https://github.com/Tomvandenberg11/frontend-data/wiki/Evaluatie)
