@@ -12,6 +12,6 @@ Hierin staat mijn logboek met de activiteiten die ik gedurende de laatste twee w
 * [Logboek](https://github.com/Tomvandenberg11/frontend-data/wiki/Logboek)
 
 ### Evaluatie 📝
-Hierin staat wat ik vond over de laatste 
+Hierin staat wat ik vond over de het vak en wat ik heb geleerd.
 * [Evaluatie](https://github.com/Tomvandenberg11/frontend-data/wiki/Evaluatie)
 
