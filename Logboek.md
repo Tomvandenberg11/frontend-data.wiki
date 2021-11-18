@@ -102,6 +102,7 @@ d3.select('#filter-continent').on('change', function () {
 
 ### Donderdag 18 november
 
-Vandaag ben ik eerst verder gegaan met documentatie. Daarna hebben we van Suwi een uitleg gekregen over hoe meerdere charts op 1 pagina laten zien kunnen worden. Ook had hij een voorbeeld met grafieken op basis van muziek. Dit was ook heel interessant om te zien.
+Vandaag ben ik eerst verder gegaan met documentatie. Daarna hebben we van Suwi een uitleg gekregen over hoe meerdere charts op 1 pagina laten zien kunnen worden. Ook had hij een voorbeeld met grafieken op basis van muziek. Dit was ook heel interessant om te zien. 
+Daarna ging ik verder aan mijn eigen project. Ik heb eerst de documentatie afgerond. Daarna deed ik nog een paar aanpassingen aan de barchart, waarvan ik dacht dat ze van toegevoegde waarde zijn.
 
 
